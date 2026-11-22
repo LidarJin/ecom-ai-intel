@@ -1,16 +1,14 @@
 {
   "seenTweets": {},
   "seenArticles": {
-    "https://www.gorgias.com/blog/ai-productivity-cx-teams-vs-magnificent-7": 1794143282343,
-    "https://www.loopreturns.com/blog/reale-actives-ecommerce-returns": 1794143285058,
-    "https://www.loopreturns.com/blog/consumer-paid-returns": 1794143285274,
-    "https://www.klaviyo.com/blog/email-segmentation-ideas": 1794143286830,
-    "https://www.klaviyo.com/blog/customer-agent-use-cases": 1794143287421,
-    "https://redo.com/blogs/redo-acquires-relist": 1794143289250,
     "https://www.loopreturns.com/blog/authors/samir-kamnani": 1794750455367,
     "https://www.loopreturns.com/blog/package-protection-ecommerce": 1794750455578,
     "https://www.klaviyo.com/blog/non-recurring-placed-order-rate": 1794750457985,
-    "https://www.klaviyo.com/blog/best-crm-software": 1794750458565
+    "https://www.klaviyo.com/blog/best-crm-software": 1794750458565,
+    "https://www.loopreturns.com/blog/authors/alex-rosas": 1795357501334,
+    "https://www.loopreturns.com/blog/eu-withdrawal-button-compliance": 1795357501919,
+    "https://www.klaviyo.com/blog/whatsapp-vs-sms-vs-email": 1795357503667,
+    "https://www.klaviyo.com/blog/composer-use-cases": 1795357504311
   },
   "seenLinkedin": {}
 }
